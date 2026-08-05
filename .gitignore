@@ -1,0 +1,4 @@
+basic-rag/
+__pycache__/
+*.pyc
+.env
