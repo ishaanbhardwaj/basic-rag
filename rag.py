@@ -43,7 +43,9 @@ class RAGPipeline:
             messages=[{"role": "user", "content": prompt}]
         )
 
-        return response.content[0].text if response.content else "No response from the model."
+        for block in response.content:
+            if block.type == "text":
+                return block.text
 
 
 if __name__ == "__main__":
