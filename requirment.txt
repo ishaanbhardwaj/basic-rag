@@ -1,2 +1,3 @@
 sentence-tansformers
-numpy   
+numpy
+anthropic
